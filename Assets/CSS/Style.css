@@ -447,7 +447,119 @@ nav{
     }
 /*=============== PORTFOLIO ===============*/
 
+        .portifolio-container{
+            grid-template-columns: repeat(3, 1fr);
+            gap: 5rem;
+        }
+
+        .portifolio-card{
+            background-color: var(--container-color);
+            padding: 1.5rem;
+            border-radius: 1.5rem;
+        }
+
+        .portifilio-img-wrapper{
+            border-radius: 1.25rem;
+            overflow: hidden;
+            display: block;
+        }
+        .portifolio-img{
+            transition: transform 0.3s;
+        }
+
+        .portifolio-card:hover .portifolio-img{
+           transform: scale(1.2); 
+        }
+
+        .portifolio-title{
+            font-size: var(--large-font-size);
+            margin-block: 1.5rem 0.5rem;
+        }
+
+        .portifolio-description{
+            font-size: var(--small-font-size);
+            width: 100%;
+        }
+
+        .portifolio-skills{
+            background-color: var(--body-color);
+            padding-inline: 0,75rem;
+            width: max-content;
+            height: 34px;
+            border-radius: 1rem;
+            display: flex;
+            align-items: center;    
+            column-gap: 0.75rem;
+            margin-block: 1.5rem;
+        }
+
+        .portifolio-skill{
+            width: 16px;
+
+        }
+
+        .portifolio-link{
+            color: var(--title-color);
+            display: inline-flex;
+            align-items: center;
+            column-gap: 0.5rem;
+            transition: color 0.4s;
+        }
+
+        .portifolio-link:hover{
+            color: var(--text-color);
+        }
+
+        .link-icon{
+            font-size: var(--small-font-size);
+        }
 /*=============== CONTACT ===============*/
+
+        .contact-container{
+            grid-template-columns: 5fr 7fr;
+            align-items: center;
+            column-gap: 1.5rem;
+        }
+
+        .contact-content{
+            padding-top: 0.5rem;
+            row-gap: 2.5rem;
+
+        }
+
+        .contact-card{
+            display: flex;
+            grid-template-columns: max-content 1fr;
+            align-items: center;
+            column-gap: 4.5rem;
+        }
+
+        .contact-icon{
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            border: 2px solid var(--body-color);
+            background-color: var(--container-color);
+            font-size: var(--h3-font-size);
+            place-items: center;
+            position: relative;
+        }
+
+        .contact-icon::before {
+           content: "";
+           position: relative;
+            left: 100%;
+            top: 50%;
+            width: 40px;
+            height: 2px;
+            background-color: var(--border1-color);
+            border: 2px solid var(--border-color);
+        }
+
+        textarea{
+            width: 100px;
+            height: 150px;
+        }
 
 /*=============== STYLE SWITCHER ===============*/
 
