@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171923"/>
+      <stop offset="100%" stop-color="#2d1b4e"/>
+    </linearGradient>
+    <linearGradient id="orange2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg2)"/>
+  <circle cx="120" cy="100" r="130" fill="#f97316" opacity="0.1"/>
+  <circle cx="690" cy="410" r="140" fill="#ec4899" opacity="0.1"/>
+  <!-- Desktop App Frame -->
+  <rect x="65" y="55" width="670" height="390" rx="16" fill="#11131c" stroke="#f97316" stroke-opacity="0.4" stroke-width="2"/>
+  <rect x="65" y="55" width="670" height="42" rx="16" fill="#1e2230"/>
+  <rect x="65" y="80" width="670" height="17" fill="#1e2230"/>
+  <text x="95" y="81" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">Java Swing &amp; Hibernate E-Commerce Client-Server</text>
+  <!-- Left Sidebar -->
+  <rect x="85" y="115" width="165" height="310" rx="12" fill="#191d2b"/>
+  <text x="105" y="146" fill="#f97316" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">CATEGORIES</text>
+  <rect x="100" y="162" width="135" height="34" rx="8" fill="url(#orange2)"/>
+  <text x="118" y="184" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">Electronics</text>
+  <rect x="100" y="206" width="135" height="34" rx="8" fill="#23283a"/>
+  <text x="118" y="228" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="12">Accessories</text>
+  <rect x="100" y="250" width="135" height="34" rx="8" fill="#23283a"/>
+  <text x="118" y="272" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="12">Apparel</text>
+  <rect x="100" y="340" width="135" height="65" rx="10" fill="#141722" stroke="#34d399" stroke-opacity="0.5"/>
+  <text x="115" y="365" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="11">Cart Total</text>
+  <text x="115" y="390" fill="#34d399" font-family="Segoe UI, sans-serif" font-size="18" font-weight="800">$429.00</text>
+  <!-- Product Cards -->
+  <rect x="270" y="115" width="215" height="145" rx="12" fill="#191d2b" stroke="#334155"/>
+  <rect x="288" y="133" width="179" height="62" rx="8" fill="#252b3d"/>
+  <text x="377" y="169" text-anchor="middle" fill="#fb923c" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">Wireless Headset</text>
+  <text x="288" y="220" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">$129.00</text>
+  <rect x="385" y="203" width="82" height="28" rx="6" fill="#f97316"/>
+  <text x="426" y="221" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">+ Add Cart</text>
+
+  <rect x="502" y="115" width="215" height="145" rx="12" fill="#191d2b" stroke="#334155"/>
+  <rect x="520" y="133" width="179" height="62" rx="8" fill="#252b3d"/>
+  <text x="609" y="169" text-anchor="middle" fill="#f472b6" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">Smart Watch Pro</text>
+  <text x="520" y="220" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">$300.00</text>
+  <rect x="617" y="203" width="82" height="28" rx="6" fill="#ec4899"/>
+  <text x="658" y="221" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">+ Add Cart</text>
+
+  <!-- Architecture Bar -->
+  <rect x="270" y="280" width="447" height="145" rx="12" fill="#191d2b" stroke="#8b5cf6" stroke-opacity="0.4"/>
+  <text x="294" y="314" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="18" font-weight="800">Client-Server ORM Architecture</text>
+  <text x="294" y="340" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="13">Customer Auth (Register / Login)  &#8594;  Category &amp; Product Catalog</text>
+  <text x="294" y="362" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="13">Hibernate ORM Persistence  &#8594;  Auto-Calculated Cart Totals</text>
+  <rect x="294" y="382" width="76" height="26" rx="13" fill="#f97316" opacity="0.25"/>
+  <text x="332" y="399" text-anchor="middle" fill="#fed7aa" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600">Java</text>
+  <rect x="380" y="382" width="90" height="26" rx="13" fill="#ec4899" opacity="0.25"/>
+  <text x="425" y="399" text-anchor="middle" fill="#fbcfe8" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600">Hibernate</text>
+  <rect x="480" y="382" width="80" height="26" rx="13" fill="#8b5cf6" opacity="0.25"/>
+  <text x="520" y="399" text-anchor="middle" fill="#ede9fe" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600">Swing UI</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1033"/>
+      <stop offset="100%" stop-color="#4c1d95"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg6)"/>
+  <circle cx="690" cy="95" r="130" fill="#ec4899" opacity="0.15"/>
+  <rect x="85" y="55" width="630" height="390" rx="20" fill="#130d26" stroke="#a855f7" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- Header -->
+  <text x="125" y="105" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="24" font-weight="800">DSA Exam Prep Quiz</text>
+  <rect x="545" y="80" width="130" height="34" rx="17" fill="#7c3aed"/>
+  <text x="610" y="102" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">Score: 95%</text>
+  <!-- Progress Bar -->
+  <rect x="125" y="128" width="550" height="10" rx="5" fill="#2e1d57"/>
+  <rect x="125" y="128" width="420" height="10" rx="5" fill="#a855f7"/>
+  <!-- Question Card -->
+  <text x="125" y="178" fill="#e9d5ff" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">Q12. What is the time complexity of Stack Push &amp; Pop?</text>
+  <rect x="125" y="198" width="550" height="44" rx="10" fill="#1f153d" stroke="#4c1d95"/>
+  <text x="148" y="225" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="14">A.  O(n) Linear Time</text>
+  <rect x="125" y="254" width="550" height="44" rx="10" fill="#064e3b" stroke="#34d399" stroke-width="2"/>
+  <text x="148" y="281" fill="#6ee7b7" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">B.  O(1) Constant Time   &#10003;</text>
+  <rect x="125" y="310" width="550" height="44" rx="10" fill="#1f153d" stroke="#4c1d95"/>
+  <text x="148" y="337" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="14">C.  O(log n) Logarithmic Time</text>
+  <!-- Tags -->
+  <rect x="125" y="380" width="82" height="28" rx="14" fill="#a855f7" opacity="0.3"/>
+  <text x="166" y="399" text-anchor="middle" fill="#f3e8ff" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">HTML5</text>
+  <rect x="218" y="380" width="76" height="28" rx="14" fill="#ec4899" opacity="0.25"/>
+  <text x="256" y="399" text-anchor="middle" fill="#fce7f3" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">CSS3</text>
+  <rect x="305" y="380" width="102" height="28" rx="14" fill="#34d399" opacity="0.25"/>
+  <text x="356" y="399" text-anchor="middle" fill="#d1fae5" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">JavaScript</text>
+</svg>

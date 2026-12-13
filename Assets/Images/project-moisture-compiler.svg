@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b192c"/>
+      <stop offset="100%" stop-color="#133b5c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg3)"/>
+  <circle cx="670" cy="110" r="130" fill="#10b981" opacity="0.12"/>
+  <!-- Window -->
+  <rect x="60" y="55" width="680" height="390" rx="16" fill="#091322" stroke="#10b981" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="60" y="55" width="680" height="42" rx="16" fill="#102542"/>
+  <rect x="60" y="80" width="680" height="17" fill="#102542"/>
+  <text x="90" y="81" fill="#6ee7b7" font-family="Consolas, monospace" font-size="13" font-weight="700">moisture_compiler.exe  —  Lexer &#8594; AST &#8594; Codegen (C)</text>
+  <!-- AST Tree Visualization -->
+  <line x1="250" y1="165" x2="170" y2="235" stroke="#38bdf8" stroke-width="3"/>
+  <line x1="250" y1="165" x2="330" y2="235" stroke="#38bdf8" stroke-width="3"/>
+  <line x1="170" y1="235" x2="130" y2="305" stroke="#10b981" stroke-width="2.5"/>
+  <line x1="170" y1="235" x2="215" y2="305" stroke="#10b981" stroke-width="2.5"/>
+  <line x1="330" y1="235" x2="330" y2="305" stroke="#a78bfa" stroke-width="2.5"/>
+  <circle cx="250" cy="165" r="28" fill="#10b981"/>
+  <text x="250" y="170" text-anchor="middle" fill="#052e16" font-family="Consolas, monospace" font-size="14" font-weight="800">IF</text>
+  <circle cx="170" cy="235" r="24" fill="#38bdf8"/>
+  <text x="170" y="240" text-anchor="middle" fill="#082f49" font-family="Consolas, monospace" font-size="14" font-weight="800">&lt;</text>
+  <circle cx="330" cy="235" r="24" fill="#a78bfa"/>
+  <text x="330" y="240" text-anchor="middle" fill="#2e1065" font-family="Consolas, monospace" font-size="12" font-weight="800">PUMP</text>
+  <rect x="92" y="295" width="76" height="32" rx="8" fill="#1e293b" stroke="#10b981"/>
+  <text x="130" y="316" text-anchor="middle" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11">MOIST</text>
+  <rect x="183" y="295" width="64" height="32" rx="8" fill="#1e293b" stroke="#10b981"/>
+  <text x="215" y="316" text-anchor="middle" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11">35%</text>
+  <rect x="292" y="295" width="76" height="32" rx="8" fill="#1e293b" stroke="#a78bfa"/>
+  <text x="330" y="316" text-anchor="middle" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11">ON()</text>
+  <!-- Codegen Panel -->
+  <rect x="415" y="125" width="295" height="285" rx="12" fill="#0f1f38" stroke="#38bdf8" stroke-opacity="0.35"/>
+  <text x="435" y="156" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="18" font-weight="800">Moisture AST Compiler</text>
+  <text x="435" y="184" fill="#94a3b8" font-family="Consolas, monospace" font-size="12">// Generated C / IR Output</text>
+  <text x="435" y="212" fill="#38bdf8" font-family="Consolas, monospace" font-size="12">TOKEN: IF, IDENT(soil), LT, NUM(35)</text>
+  <text x="435" y="238" fill="#6ee7b7" font-family="Consolas, monospace" font-size="12">AST_NODE: COND_BRANCH</text>
+  <text x="435" y="264" fill="#c4b5fd" font-family="Consolas, monospace" font-size="12">CODEGEN: CMP R1, #35</text>
+  <text x="435" y="290" fill="#c4b5fd" font-family="Consolas, monospace" font-size="12">         JGE SKIP_PUMP</text>
+  <text x="435" y="316" fill="#fbbf24" font-family="Consolas, monospace" font-size="12">         CALL ACTIVATE_PUMP</text>
+  <rect x="435" y="355" width="70" height="28" rx="14" fill="#10b981" opacity="0.25"/>
+  <text x="470" y="373" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">C Lang</text>
+  <rect x="515" y="355" width="85" height="28" rx="14" fill="#38bdf8" opacity="0.25"/>
+  <text x="557" y="373" text-anchor="middle" fill="#bae6fd" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">AST/Lexer</text>
+  <rect x="610" y="355" width="80" height="28" rx="14" fill="#a78bfa" opacity="0.25"/>
+  <text x="650" y="373" text-anchor="middle" fill="#ede9fe" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">Win32 GUI</text>
+</svg>

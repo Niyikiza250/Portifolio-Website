@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg7" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="accent7" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg7)"/>
+  <circle cx="680" cy="100" r="130" fill="#10b981" opacity="0.12"/>
+  <rect x="65" y="55" width="670" height="390" rx="16" fill="#0b1120" stroke="#10b981" stroke-opacity="0.4" stroke-width="2"/>
+  <rect x="65" y="55" width="670" height="46" rx="16" fill="#131c31"/>
+  <rect x="65" y="84" width="670" height="17" fill="#131c31"/>
+  <text x="95" y="83" fill="#6ee7b7" font-family="Segoe UI, sans-serif" font-size="14" font-weight="800">ORDER MANAGEMENT CRUD — PHP &amp; MySQL</text>
+  <!-- CRUD Pills -->
+  <rect x="95" y="122" width="110" height="34" rx="8" fill="#10b981"/>
+  <text x="150" y="144" text-anchor="middle" fill="#052e16" font-family="Segoe UI, sans-serif" font-size="12" font-weight="800">+ CREATE</text>
+  <rect x="218" y="122" width="110" height="34" rx="8" fill="#3b82f6"/>
+  <text x="273" y="144" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="12" font-weight="800">READ</text>
+  <rect x="341" y="122" width="110" height="34" rx="8" fill="#f59e0b"/>
+  <text x="396" y="144" text-anchor="middle" fill="#451a03" font-family="Segoe UI, sans-serif" font-size="12" font-weight="800">UPDATE</text>
+  <rect x="464" y="122" width="110" height="34" rx="8" fill="#ef4444"/>
+  <text x="519" y="144" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="12" font-weight="800">DELETE</text>
+  <!-- Table Mockup -->
+  <rect x="95" y="178" width="610" height="225" rx="12" fill="#131c31" stroke="#334155"/>
+  <rect x="95" y="178" width="610" height="38" rx="12" fill="#1e293b"/>
+  <text x="120" y="202" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">ORDER ID</text>
+  <text x="235" y="202" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">PRODUCT</text>
+  <text x="435" y="202" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">QTY</text>
+  <text x="525" y="202" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">STATUS</text>
+
+  <text x="120" y="248" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">#ORD-1042</text>
+  <text x="235" y="248" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">Classic Leather Runner</text>
+  <text x="435" y="248" fill="#cbd5e1" font-family="Consolas, monospace" font-size="13">12</text>
+  <rect x="520" y="232" width="90" height="24" rx="12" fill="#065f46"/>
+  <text x="565" y="248" text-anchor="middle" fill="#6ee7b7" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">Completed</text>
+
+  <line x1="110" y1="272" x2="690" y2="272" stroke="#1e293b"/>
+  <text x="120" y="302" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">#ORD-1043</text>
+  <text x="235" y="302" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">Urban Canvas Bag</text>
+  <text x="435" y="302" fill="#cbd5e1" font-family="Consolas, monospace" font-size="13">05</text>
+  <rect x="520" y="286" width="90" height="24" rx="12" fill="#1e3a8a"/>
+  <text x="565" y="302" text-anchor="middle" fill="#93c5fd" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">Processing</text>
+
+  <line x1="110" y1="326" x2="690" y2="326" stroke="#1e293b"/>
+  <text x="120" y="356" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">#ORD-1044</text>
+  <text x="235" y="356" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">Sport Sandals Pro</text>
+  <text x="435" y="356" fill="#cbd5e1" font-family="Consolas, monospace" font-size="13">08</text>
+  <rect x="520" y="340" width="90" height="24" rx="12" fill="#065f46"/>
+  <text x="565" y="356" text-anchor="middle" fill="#6ee7b7" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">Completed</text>
+</svg>

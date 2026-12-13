@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1033"/>
+      <stop offset="100%" stop-color="#3b1d7a"/>
+    </linearGradient>
+    <linearGradient id="accent1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg1)"/>
+  <circle cx="680" cy="90" r="140" fill="#8b5cf6" opacity="0.12"/>
+  <circle cx="110" cy="430" r="120" fill="#38bdf8" opacity="0.10"/>
+  <!-- Browser Window -->
+  <rect x="60" y="55" width="680" height="390" rx="18" fill="#120c24" stroke="#8b5cf6" stroke-opacity="0.4" stroke-width="2"/>
+  <rect x="60" y="55" width="680" height="44" rx="18" fill="#1e1538"/>
+  <rect x="60" y="81" width="680" height="18" fill="#1e1538"/>
+  <circle cx="92" cy="77" r="7" fill="#f87171"/>
+  <circle cx="116" cy="77" r="7" fill="#fbbf24"/>
+  <circle cx="140" cy="77" r="7" fill="#34d399"/>
+  <rect x="200" y="67" width="320" height="20" rx="10" fill="#120c24"/>
+  <text x="220" y="81" fill="#a78bfa" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600">mifem.app / artex-security-guard</text>
+  <!-- Shield Icon -->
+  <g transform="translate(110, 145)">
+    <path d="M90 10 L165 40 V110 C165 162 132 198 90 215 C48 198 15 162 15 110 V40 Z" fill="url(#accent1)" opacity="0.2" stroke="url(#accent1)" stroke-width="4"/>
+    <path d="M62 112 L82 132 L122 86" fill="none" stroke="#34d399" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Right Content Cards -->
+  <text x="320" y="160" fill="#ffffff" font-family="Segoe UI, sans-serif" font-size="28" font-weight="800">MIFEM + ARTEX</text>
+  <text x="320" y="188" fill="#c4b5fd" font-family="Segoe UI, sans-serif" font-size="15">SDA Community Portal &amp; Auth Security Suite</text>
+  <rect x="320" y="212" width="370" height="58" rx="12" fill="#1f163b" stroke="#34d399" stroke-opacity="0.45"/>
+  <circle cx="350" cy="241" r="10" fill="#34d399"/>
+  <text x="372" y="237" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">Route Guards &amp; RBAC Verified</text>
+  <text x="372" y="256" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="12">Zero AuthN / AuthZ vulnerabilities detected</text>
+  <rect x="320" y="286" width="178" height="72" rx="12" fill="#1f163b" stroke="#8b5cf6" stroke-opacity="0.4"/>
+  <text x="338" y="316" fill="#38bdf8" font-family="Segoe UI, sans-serif" font-size="20" font-weight="800">SPA Nav</text>
+  <text x="338" y="340" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="12">Home &amp; News Feeds</text>
+  <rect x="512" y="286" width="178" height="72" rx="12" fill="#1f163b" stroke="#8b5cf6" stroke-opacity="0.4"/>
+  <text x="530" y="316" fill="#a78bfa" font-family="Segoe UI, sans-serif" font-size="20" font-weight="800">ARTEX</text>
+  <text x="530" y="340" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="12">Automated Audit</text>
+  <!-- Bottom badges -->
+  <rect x="110" y="385" width="90" height="28" rx="14" fill="#8b5cf6" opacity="0.3"/>
+  <text x="155" y="403" text-anchor="middle" fill="#ede9fe" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">Full-Stack</text>
+  <rect x="212" y="385" width="90" height="28" rx="14" fill="#38bdf8" opacity="0.25"/>
+  <text x="257" y="403" text-anchor="middle" fill="#e0f2fe" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">Security</text>
+  <rect x="314" y="385" width="105" height="28" rx="14" fill="#34d399" opacity="0.25"/>
+  <text x="366" y="403" text-anchor="middle" fill="#d1fae5" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">Responsive</text>
+</svg>

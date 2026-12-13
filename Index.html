@@ -3,74 +3,123 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portifolio Website</title>
+    <title>Eric Niyikiza | Software Engineer &amp; Web Developer</title>
     <link
-    href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css"
-    rel="stylesheet"/>
-    <link rel="stylesheet" href="Assets/CSS/style.css">
+        href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css"
+        rel="stylesheet"
+    />
+    <link rel="stylesheet" href="Assets/CSS/Style.css">
 </head>
 <body>
     <!-- ======= NAVBAR ======= -->
-    <nav class="nav">
-        <div class="nav-menu">
+    <nav class="nav" aria-label="Main Navigation">
+        <div class="nav-menu" id="nav-menu">
             <ul class="nav-list grid">
                 <li class="nav-item">
                     <a href="Index.html" class="nav-link active-link">
-                        <i class="ri-home-4-line nav-icon "></i>
-                        <h3 class="nav-name">Home</h3>
+                        <i class="ri-home-4-line nav-icon"></i>
+                        <span class="nav-name">Home</span>
                     </a>
                 </li>
 
                 <li class="nav-item">
-                    <a href="About.html" class="nav-link ">
+                    <a href="About.html" class="nav-link">
                         <i class="ri-user-3-line nav-icon"></i>
-                        <h3 class="nav-name">About</h3>
+                        <span class="nav-name">About</span>
                     </a>
                 </li>
 
                 <li class="nav-item">
                     <a href="Portifolio.html" class="nav-link">
                         <i class="ri-folder-2-line nav-icon"></i>
-                        <h3 class="nav-name">Portifolio</h3>
+                        <span class="nav-name">Portfolio</span>
                     </a>
                 </li>
 
                 <li class="nav-item">
                     <a href="Contact.html" class="nav-link">
                         <i class="ri-mail-open-line nav-icon"></i>
-                        <h3 class="nav-name">Contact</h3>
+                        <span class="nav-name">Contact</span>
                     </a>
                 </li>
             </ul>
-            <i class="ri-close-line"></i>
+            <button type="button" class="nav-close" id="nav-close" aria-label="Close navigation menu">
+                <i class="ri-close-line"></i>
+            </button>
         </div>
-        <div class="nav-toggle">
+
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Open navigation menu">
             <i class="ri-menu-3-line"></i>
-        </div>
+        </button>
     </nav>
+
     <!--======== MAIN ======== -->
     <main class="main">
-    <!--======== HOME ======== -->
-    <section class="home-container grid" id="home">
-        <img src="Assets/Images/Profile.jpg" alt="Profile Picture" class="home-img">
-        <div class="home-content">
-            <h1 class="home-title"><span>I'm Eric Niyikiza</span></h1>
-            <h3 class="home-subtitle">Web Developer</h3>
-            <p class="home-description">
-                I am a passionate web developer with experience in creating dynamic and responsive websites.
-            </p>
-            <a href="#contact" class="button button--flex">
-                Contact Me Here
-                <i class="ri-arrow-right-line button-icon"></i>
-            </a>
-        </div>
+        <!--======== HOME ======== -->
+        <section class="home-container grid" id="home">
+            <img src="Assets/Images/Profile.jpg" alt="Eric Niyikiza profile picture" class="home-img">
 
-        <div class="color-block"></div>
-    </section>
-        </main>
+            <div class="home-content">
+                <h1 class="home-title"><span>I'm Eric Niyikiza</span></h1>
+                <h2 class="home-subtitle">Software Engineer &amp; Full-Stack Developer</h2>
+                <p class="home-description">
+                    I am a Software Engineering student and full-stack developer based in Kigali, Rwanda.
+                    I build secure web platforms, client-server desktop applications in Java &amp; Hibernate,
+                    and systems-level C compilers and data structure tools.
+                </p>
+
+                <div class="home-actions">
+                    <a href="Portifolio.html" class="button">
+                        Explore My Projects
+                        <span class="button-icon">
+                            <i class="ri-folder-open-line"></i>
+                        </span>
+                    </a>
+
+                    <a href="Assets/PDF/Eric-CV.pdf" download="Eric-Niyikiza-CV.pdf" class="button button--secondary">
+                        Download CV
+                        <span class="button-icon">
+                            <i class="ri-download-2-fill"></i>
+                        </span>
+                    </a>
+
+                    <a href="Contact.html" class="button button--secondary">
+                        Contact Me
+                        <span class="button-icon">
+                            <i class="ri-arrow-right-line"></i>
+                        </span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="color-block" aria-hidden="true"></div>
+        </section>
+    </main>
+
     <!--======== STYLE SWITCHER ======== -->
+    <aside class="style-switcher" id="style-switcher" aria-label="Theme Switcher">
+        <button type="button" class="style-switcher-toggler" id="switcher-toggler" aria-label="Toggle color switcher">
+            <i class="ri-settings-3-line"></i>
+        </button>
+        <button type="button" class="style-switcher-theme" id="theme-toggler" aria-label="Toggle dark and light mode">
+            <i class="ri-moon-line" id="theme-icon"></i>
+        </button>
+
+        <h3 class="style-switcher-title">Theme Colors</h3>
+        <button type="button" class="style-switcher-close" id="switcher-close" aria-label="Close color switcher">
+            <i class="ri-close-line"></i>
+        </button>
+
+        <div class="style-switcher-colors">
+            <button type="button" class="style-switcher-color active-color" data-hue="271" style="background: hsl(271, 76%, 53%);" aria-label="Purple theme"></button>
+            <button type="button" class="style-switcher-color" data-hue="215" style="background: hsl(215, 76%, 53%);" aria-label="Blue theme"></button>
+            <button type="button" class="style-switcher-color" data-hue="156" style="background: hsl(156, 72%, 42%);" aria-label="Emerald theme"></button>
+            <button type="button" class="style-switcher-color" data-hue="348" style="background: hsl(348, 76%, 53%);" aria-label="Crimson theme"></button>
+            <button type="button" class="style-switcher-color" data-hue="32" style="background: hsl(32, 85%, 50%);" aria-label="Amber theme"></button>
+        </div>
+    </aside>
 
     <!--======== MAIN JS ======== -->
-    <script src="Assets/JS/main.js"></script>
+    <script src="Assets/JS/Main.js"></script>
 </body>
 </html>

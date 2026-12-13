@@ -3,201 +3,313 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portifolio Projects</title>
-
-    <!---========= REMIX ICONS ==========-->
+    <title>Portfolio Projects | Eric Niyikiza</title>
     <link
-    href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css"
-    rel="stylesheet"/>
-    <!---======== CSS ================-->
-
-    <link rel="stylesheet" href="Assets/CSS/style.css">
-
+        href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css"
+        rel="stylesheet"
+    />
+    <link rel="stylesheet" href="Assets/CSS/Style.css">
 </head>
 <body>
-
     <!--======= NAVBAR =======-->
-
-    <nav class="nav">
-        <div class="nav-menu">
+    <nav class="nav" aria-label="Main Navigation">
+        <div class="nav-menu" id="nav-menu">
             <ul class="nav-list grid">
                 <li class="nav-item">
-                    <a href="Index.html" class="nav-link ">
-                        <i class="ri-home-4-line nav-icon "></i>
-                        <h3 class="nav-name">Home</h3>
+                    <a href="Index.html" class="nav-link">
+                        <i class="ri-home-4-line nav-icon"></i>
+                        <span class="nav-name">Home</span>
                     </a>
                 </li>
 
                 <li class="nav-item">
-                    <a href="About.html" class="nav-link ">
+                    <a href="About.html" class="nav-link">
                         <i class="ri-user-3-line nav-icon"></i>
-                        <h3 class="nav-name">About</h3>
+                        <span class="nav-name">About</span>
                     </a>
                 </li>
 
                 <li class="nav-item">
                     <a href="Portifolio.html" class="nav-link active-link">
                         <i class="ri-folder-2-line nav-icon"></i>
-                        <h3 class="nav-name">Portifolio</h3>
+                        <span class="nav-name">Portfolio</span>
                     </a>
                 </li>
 
                 <li class="nav-item">
                     <a href="Contact.html" class="nav-link">
                         <i class="ri-mail-open-line nav-icon"></i>
-                        <h3 class="nav-name">Contact</h3>
+                        <span class="nav-name">Contact</span>
                     </a>
                 </li>
             </ul>
-            <i class="ri-close-line"></i>
+            <button type="button" class="nav-close" id="nav-close" aria-label="Close navigation menu">
+                <i class="ri-close-line"></i>
+            </button>
         </div>
-        <div class="nav-toggle">
+
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Open navigation menu">
             <i class="ri-menu-3-line"></i>
-        </div>
+        </button>
     </nav>
 
     <!--======= MAIN =========-->
     <main class="section container">
-    <!--======= PORTIFOLIO =========-->
-        <section class="portifolio section" id="portifolio">
-            <h2 class="section-title">My<span>Projects</span></h2>
+        <!--======= PORTFOLIO =========-->
+        <section class="portifolio" id="portifolio">
+            <h1 class="section-title">My <span>Projects</span></h1>
 
-            <div class="portifolio-container container grid">
-                <article class="portifolio-card">
-                   <a href="#" class="portifolio-img-wrapper">
-                    <img src="Assets/Images/Project1.webp" alt="" class="portifolio-img">
-                   </a>
+            <div class="portifolio-filters" role="tablist" aria-label="Filter projects by category">
+                <button type="button" class="filter-btn active-filter" data-filter="all">All Projects (7)</button>
+                <button type="button" class="filter-btn" data-filter="web">Web Apps</button>
+                <button type="button" class="filter-btn" data-filter="desktop">Desktop &amp; C</button>
+                <button type="button" class="filter-btn" data-filter="security">Security</button>
+            </div>
 
-                   <h3 class="portifolio-title">Student Management System</h3>
-                   <p class="portifolio-description">
-                    Built to store and manage student information (names, grades, and IDs). Demonstrated skills in data structures (arrays, linked lists) and file handling
-                   </p>
+            <div class="portifolio-container grid">
+                <!-- Project 1: MIFEM + ARTEX -->
+                <article class="portifolio-card" data-category="web security">
+                    <a href="#project-details" class="portifolio-img-wrapper" data-project="mifem">
+                        <img src="Assets/Images/project-mifem-artex.svg" alt="MIFEM and ARTEX Security Platform" class="portifolio-img">
+                        <span class="portifolio-category">Full-Stack &amp; Security</span>
+                    </a>
 
-                   <div class="portifolio-skills">
-                    <img src="Assets/Images/C-logo.png" alt="" class="portifolio-skills">
-                    <img src="Assets/Images/Adobe_XD-logo.png" alt="" class="portifolio-skills">
-                   </div>
+                    <h2 class="portifolio-title">MIFEM Portal &amp; ARTEX Security</h2>
+                    <p class="portifolio-description">
+                        Full-stack SDA community platform featuring role-based route guards, single-page Home &amp; News
+                        navigation, responsive mobile branding, and ARTEX integration for AuthN/AuthZ vulnerability detection.
+                    </p>
 
-                   <a href="#" class="portifolio-link">
-                    <i class="ri-links-line link-icon"></i>
-                     Visit Project
+                    <div class="portifolio-skills">
+                        <span class="portifolio-skill-tag">React / JS</span>
+                        <span class="portifolio-skill-tag">Node.js</span>
+                        <span class="portifolio-skill-tag">ARTEX</span>
+                        <span class="portifolio-skill-tag">RBAC</span>
+                    </div>
+
+                    <a href="#project-details" class="portifolio-link" data-project="mifem">
+                        <i class="ri-eye-line link-icon"></i>
+                        View Project Details
                     </a>
                 </article>
 
-                <article class="portifolio-card">
-                   <a href="#" class="portifolio-img-wrapper">
-                    <img src="Assets/Images/Project2.jpg" alt="" class="portifolio-img">
-                   </a>
+                <!-- Project 2: Java Swing & Hibernate E-Commerce -->
+                <article class="portifolio-card" data-category="desktop">
+                    <a href="#project-details" class="portifolio-img-wrapper" data-project="java-ecommerce">
+                        <img src="Assets/Images/project-java-ecommerce.svg" alt="Java Swing and Hibernate E-Commerce System" class="portifolio-img">
+                        <span class="portifolio-category">Desktop Client-Server</span>
+                    </a>
 
-                   <h3 class="portifolio-title">Online Library Catalog</h3>
-                   <p class="portifolio-description">
-                     A web app that allows students to search for books, save favorites, and view details. Showcased expertise in DOM manipulation, responsive design, and CSS transitions.
-                   </p>
+                    <h2 class="portifolio-title">Java Swing &amp; Hibernate E-Commerce</h2>
+                    <p class="portifolio-description">
+                        Client-server desktop e-commerce system with mandatory customer registration &amp; login,
+                        category and product browsing, shopping cart management, and automatic order total calculation.
+                    </p>
 
-                   <div class="portifolio-skills">
-                    <img src="Assets/Images/html-log.jpg" alt="" class="portifolio-skills">
-                    <img src="Assets/Images/css-logo.png" alt="" class="portifolio-skills">
-                    <img src="Assets/Images/js-log.png" alt="" class="portifolio-skills">
-                   </div>
+                    <div class="portifolio-skills">
+                        <span class="portifolio-skill-tag">Java</span>
+                        <span class="portifolio-skill-tag">Swing GUI</span>
+                        <span class="portifolio-skill-tag">Hibernate ORM</span>
+                        <span class="portifolio-skill-tag">SQL</span>
+                    </div>
 
-                   <a href="#" class="portifolio-link">
-                    <i class="ri-links-line link-icon"></i>
-                     Visit Project
+                    <a href="#project-details" class="portifolio-link" data-project="java-ecommerce">
+                        <i class="ri-eye-line link-icon"></i>
+                        View Project Details
                     </a>
                 </article>
 
-                <article class="portifolio-card">
-                   <a href="#" class="portifolio-img-wrapper">
-                    <img src="Assets/Images/Project3.jpeg" alt="" class="portifolio-img">
-                   </a>
+                <!-- Project 3: Smart Moisture Sensor C Compiler -->
+                <article class="portifolio-card" data-category="desktop">
+                    <a href="#project-details" class="portifolio-img-wrapper" data-project="moisture-compiler">
+                        <img src="Assets/Images/project-moisture-compiler.svg" alt="Smart Moisture Sensor Compiler in C" class="portifolio-img">
+                        <span class="portifolio-category">C Compiler &amp; AST</span>
+                    </a>
 
-                   <h3 class="portifolio-title">Event Planner Tool</h3>
-                   <p class="portifolio-description">
-                   Application designed to organize events by adding time, location, and participants. Highlighted skills in form validation, dynamic updates, and user-friendly interface design.
-                   </p>
+                    <h2 class="portifolio-title">Smart Moisture Sensor Compiler</h2>
+                    <p class="portifolio-description">
+                        Desktop GUI compiler written in C implementing lexical analysis, Abstract Syntax Tree (AST)
+                        construction, and target code generation for automated soil moisture control logic.
+                    </p>
 
-                   <div class="portifolio-skills">
-                    <img src="Assets/Images/js-log.png" alt="" class="portifolio-skills">
-                    <img src="Assets/Images/bootstrap-logo.png" alt="" class="portifolio-skills">
-                   </div>
+                    <div class="portifolio-skills">
+                        <span class="portifolio-skill-tag">C Language</span>
+                        <span class="portifolio-skill-tag">Lexer &amp; AST</span>
+                        <span class="portifolio-skill-tag">Codegen</span>
+                        <span class="portifolio-skill-tag">Win32 GUI</span>
+                    </div>
 
-                   <a href="#" class="portifolio-link">
-                    <i class="ri-links-line link-icon"></i>
-                     Visit Project
+                    <a href="#project-details" class="portifolio-link" data-project="moisture-compiler">
+                        <i class="ri-eye-line link-icon"></i>
+                        View Project Details
                     </a>
                 </article>
 
-                <article class="portifolio-card">
-                   <a href="#" class="portifolio-img-wrapper">
-                    <img src="Assets/Images/Project4.jpg" alt="" class="portifolio-img">
-                   </a>
+                <!-- Project 4: Infix-to-Postfix/Prefix Converter -->
+                <article class="portifolio-card" data-category="desktop">
+                    <a href="#project-details" class="portifolio-img-wrapper" data-project="infix-converter">
+                        <img src="Assets/Images/project-infix-converter.svg" alt="Infix to Postfix and Prefix Converter in C" class="portifolio-img">
+                        <span class="portifolio-category">C Data Structures</span>
+                    </a>
 
-                   <h3 class="portifolio-title">Personal Portfolio Website</h3>
-                   <p class="portifolio-description">
-                    - A personal website showcasing projects, skills, and contact information. Demonstrated abilities in web design, CSS transforms & transitions, and responsive layouts.
+                    <h2 class="portifolio-title">Infix-to-Postfix/Prefix Converter</h2>
+                    <p class="portifolio-description">
+                        C desktop GUI application powered by a custom Stack ADT that converts complex algebraic infix
+                        expressions into Postfix (RPN) and Prefix (Polish) notations with precedence handling.
+                    </p>
 
-                   </p>
+                    <div class="portifolio-skills">
+                        <span class="portifolio-skill-tag">C Language</span>
+                        <span class="portifolio-skill-tag">Stack ADT</span>
+                        <span class="portifolio-skill-tag">Algorithms</span>
+                        <span class="portifolio-skill-tag">Win32 GUI</span>
+                    </div>
 
-                   <div class="portifolio-skills">
-                    <img src="Assets/Images/html-log.jpg" alt="" class="portifolio-skills">
-                    <img src="Assets/Images/css-logo.png" alt="" class="portifolio-skills">
-                    <img src="Assets/Images/js-log.png" alt="" class="portifolio-skills">
-                   </div>
-
-                   <a href="#" class="portifolio-link">
-                    <i class="ri-links-line link-icon"></i>
-                     Visit Project
+                    <a href="#project-details" class="portifolio-link" data-project="infix-converter">
+                        <i class="ri-eye-line link-icon"></i>
+                        View Project Details
                     </a>
                 </article>
 
-                <article class="portifolio-card">
-                   <a href="#" class="portifolio-img-wrapper">
-                    <img src="Assets/Images/Project5.png" alt="" class="portifolio-img">
-                   </a>
+                <!-- Project 5: Online Observation System for Shoe Sales -->
+                <article class="portifolio-card" data-category="web">
+                    <a href="#project-details" class="portifolio-img-wrapper" data-project="shoe-store">
+                        <img src="Assets/Images/project-shoe-store.svg" alt="Online Observation System for Shoe Sales" class="portifolio-img">
+                        <span class="portifolio-category">PHP &amp; MySQL</span>
+                    </a>
 
-                   <h3 class="portifolio-title">TO DO LIST</h3>
-                   <p class="portifolio-description">
-                    A To-Do List is a simple productivity tool 
-                    designed to help individuals organize tasks, track progress, and maintain discipline in daily activities.
-                   </p>
+                    <h2 class="portifolio-title">Online Observation System for Shoe Sales</h2>
+                    <p class="portifolio-description">
+                        Multi-role PHP &amp; MySQL e-commerce and customer behavior tracking platform with Customer,
+                        Manager, and Admin dashboards, live cart, payment flow, and TCPDF report exports.
+                    </p>
 
-                   <div class="portifolio-skills">
-                    <img src="Assets/Images/html-log.jpg" alt="" class="portifolio-skills">
-                    <img src="Assets/Images/css-logo.png" alt="" class="portifolio-skills">
-                    <img src="Assets/Images/js-log.png" alt="" class="portifolio-skills">
-                   </div>
+                    <div class="portifolio-skills">
+                        <span class="portifolio-skill-tag">PHP</span>
+                        <span class="portifolio-skill-tag">MySQL</span>
+                        <span class="portifolio-skill-tag">JavaScript</span>
+                        <span class="portifolio-skill-tag">TCPDF</span>
+                    </div>
 
-                   <a href="#" class="portifolio-link">
-                    <i class="ri-links-line link-icon"></i>
-                     Visit Project
+                    <a href="#project-details" class="portifolio-link" data-project="shoe-store">
+                        <i class="ri-eye-line link-icon"></i>
+                        View Project Details
                     </a>
                 </article>
 
-                <article class="portifolio-card">
-                   <a href="#" class="portifolio-img-wrapper">
-                    <img src="Assets/Images/Project6.jpg" alt="" class="portifolio-img">
-                   </a>
+                <!-- Project 6: Database-Driven Order Management System -->
+                <article class="portifolio-card" data-category="web">
+                    <a href="#project-details" class="portifolio-img-wrapper" data-project="order-management">
+                        <img src="Assets/Images/project-order-management.svg" alt="Database-Driven Order Management System" class="portifolio-img">
+                        <span class="portifolio-category">PHP &amp; MySQL CRUD</span>
+                    </a>
 
-                   <h3 class="portifolio-title">Weather Forecast Application</h3>
-                   <p class="portifolio-description">
-                    - Built a web app that fetches real-time weather data from an external API. Users 
-                    can search by city name to view current conditions, 
-                    temperature, humidity.
-                   </p>
+                    <h2 class="portifolio-title">Database-Driven Order Management System</h2>
+                    <p class="portifolio-description">
+                        PHP &amp; MySQL web application enabling complete CRUD operations for product inventory and
+                        order management with structured relational database tables.
+                    </p>
 
-                   <div class="portifolio-skills">
-                    <img src="Assets/Images/html-log.jpg" alt="" class="portifolio-skills">
-                    <img src="Assets/Images/css-logo.png" alt="" class="portifolio-skills">
-                    <img src="Assets/Images/js-log.png" alt="" class="portifolio-skills">
-                   </div>
+                    <div class="portifolio-skills">
+                        <span class="portifolio-skill-tag">PHP</span>
+                        <span class="portifolio-skill-tag">MySQL</span>
+                        <span class="portifolio-skill-tag">HTML5</span>
+                        <span class="portifolio-skill-tag">CSS3</span>
+                    </div>
 
-                   <a href="#" class="portifolio-link">
-                    <i class="ri-links-line link-icon"></i>
-                     Visit Project
+                    <a href="#project-details" class="portifolio-link" data-project="order-management">
+                        <i class="ri-eye-line link-icon"></i>
+                        View Project Details
+                    </a>
+                </article>
+
+                <!-- Project 6: DSA Exam Prep Interactive Quiz -->
+                <article class="portifolio-card" data-category="web">
+                    <a href="#project-details" class="portifolio-img-wrapper" data-project="dsa-quiz">
+                        <img src="Assets/Images/project-dsa-quiz.svg" alt="DSA Exam Prep Interactive Quiz" class="portifolio-img">
+                        <span class="portifolio-category">Interactive Web App</span>
+                    </a>
+
+                    <h2 class="portifolio-title">DSA Exam Prep Interactive Quiz</h2>
+                    <p class="portifolio-description">
+                        Interactive web application built for Data Structures &amp; Algorithms exam preparation,
+                        featuring instant feedback, real-time score tracking, and clean responsive styling.
+                    </p>
+
+                    <div class="portifolio-skills">
+                        <span class="portifolio-skill-tag">HTML5</span>
+                        <span class="portifolio-skill-tag">CSS3</span>
+                        <span class="portifolio-skill-tag">JavaScript</span>
+                    </div>
+
+                    <a href="#project-details" class="portifolio-link" data-project="dsa-quiz">
+                        <i class="ri-eye-line link-icon"></i>
+                        View Project Details
                     </a>
                 </article>
             </div>
+        </section>
+    </main>
 
-    <script src="Assets/JS/main.js"></script>
+    <!--=========== PROJECT DETAILS MODAL ==========-->
+    <div class="project-modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="project-modal-content">
+            <button type="button" class="project-modal-close" id="project-modal-close" aria-label="Close project details">
+                <i class="ri-close-line"></i>
+            </button>
+
+            <img src="" alt="" class="project-modal-img" id="modal-img">
+            <span class="project-modal-category" id="modal-category"></span>
+            <h2 class="project-modal-title" id="modal-title"></h2>
+            <p class="project-modal-description" id="modal-description"></p>
+
+            <h3 class="project-modal-subtitle">Key Highlights &amp; Architecture</h3>
+            <ul class="project-modal-highlights" id="modal-highlights"></ul>
+
+            <h3 class="project-modal-subtitle">Technologies Used</h3>
+            <div class="portifolio-skills" id="modal-tech"></div>
+
+            <div class="home-actions">
+                <a href="https://github.com/Niyikiza250" target="_blank" rel="noopener noreferrer" class="button">
+                    Visit GitHub Profile
+                    <span class="button-icon">
+                        <i class="ri-github-fill"></i>
+                    </span>
+                </a>
+                <a href="Contact.html" class="button button--secondary">
+                    Discuss This Project
+                    <span class="button-icon">
+                        <i class="ri-mail-send-line"></i>
+                    </span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!--=========== STYLE SWITCHER ==========-->
+    <aside class="style-switcher" id="style-switcher" aria-label="Theme Switcher">
+        <button type="button" class="style-switcher-toggler" id="switcher-toggler" aria-label="Toggle color switcher">
+            <i class="ri-settings-3-line"></i>
+        </button>
+        <button type="button" class="style-switcher-theme" id="theme-toggler" aria-label="Toggle dark and light mode">
+            <i class="ri-moon-line" id="theme-icon"></i>
+        </button>
+
+        <h3 class="style-switcher-title">Theme Colors</h3>
+        <button type="button" class="style-switcher-close" id="switcher-close" aria-label="Close color switcher">
+            <i class="ri-close-line"></i>
+        </button>
+
+        <div class="style-switcher-colors">
+            <button type="button" class="style-switcher-color active-color" data-hue="271" style="background: hsl(271, 76%, 53%);" aria-label="Purple theme"></button>
+            <button type="button" class="style-switcher-color" data-hue="215" style="background: hsl(215, 76%, 53%);" aria-label="Blue theme"></button>
+            <button type="button" class="style-switcher-color" data-hue="156" style="background: hsl(156, 72%, 42%);" aria-label="Emerald theme"></button>
+            <button type="button" class="style-switcher-color" data-hue="348" style="background: hsl(348, 76%, 53%);" aria-label="Crimson theme"></button>
+            <button type="button" class="style-switcher-color" data-hue="32" style="background: hsl(32, 85%, 50%);" aria-label="Amber theme"></button>
+        </div>
+    </aside>
+
+    <!--=========== MAIN JS ==========-->
+    <script src="Assets/JS/Main.js"></script>
 </body>
 </html>

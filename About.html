@@ -3,349 +3,423 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>More about Eric</title>
-    <!---========= REMIX ICONS ==========-->
+    <title>About Eric Niyikiza</title>
     <link
-    href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css"
-    rel="stylesheet"/>
-    <!---======== CSS ================-->
-
-    <link rel="stylesheet" href="Assets/CSS/style.css">
+        href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css"
+        rel="stylesheet"
+    />
+    <link rel="stylesheet" href="Assets/CSS/Style.css">
 </head>
 <body>
     <!--======= NAVBAR =======-->
-
-    <nav class="nav">
-        <div class="nav-menu">
+    <nav class="nav" aria-label="Main Navigation">
+        <div class="nav-menu" id="nav-menu">
             <ul class="nav-list grid">
                 <li class="nav-item">
-                    <a href="Index.html" class="nav-link ">
-                        <i class="ri-home-4-line nav-icon "></i>
-                        <h3 class="nav-name">Home</h3>
+                    <a href="Index.html" class="nav-link">
+                        <i class="ri-home-4-line nav-icon"></i>
+                        <span class="nav-name">Home</span>
                     </a>
                 </li>
 
                 <li class="nav-item">
                     <a href="About.html" class="nav-link active-link">
                         <i class="ri-user-3-line nav-icon"></i>
-                        <h3 class="nav-name">About</h3>
+                        <span class="nav-name">About</span>
                     </a>
                 </li>
 
                 <li class="nav-item">
                     <a href="Portifolio.html" class="nav-link">
                         <i class="ri-folder-2-line nav-icon"></i>
-                        <h3 class="nav-name">Portifolio</h3>
+                        <span class="nav-name">Portfolio</span>
                     </a>
                 </li>
 
                 <li class="nav-item">
                     <a href="Contact.html" class="nav-link">
                         <i class="ri-mail-open-line nav-icon"></i>
-                        <h3 class="nav-name">Contact</h3>
+                        <span class="nav-name">Contact</span>
                     </a>
                 </li>
             </ul>
-            <i class="ri-close-line"></i>
+            <button type="button" class="nav-close" id="nav-close" aria-label="Close navigation menu">
+                <i class="ri-close-line"></i>
+            </button>
         </div>
-        <div class="nav-toggle">
+
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Open navigation menu">
             <i class="ri-menu-3-line"></i>
-        </div>
+        </button>
     </nav>
 
     <!--======= MAIN =========-->
-        <main class="section container">
-    <!--===== ABOUT =====-->
-    <section class="about section" id="about">
-        <h2 class="section-title">About <span>Me</span></h2>
-        
-        <div class="about-container grid">
-            <div class="about-info">
-                <h3 class="section-subtitle">Person Infos</h3>
-                <ul class="info-list grid">
-                    <li class="info-item">
-                        <span class="info-title"> First Name:</span>
-                        <span class="info-description">Eric</span>
-                    </li>
+    <main class="section container">
+        <!--===== ABOUT =====-->
+        <section class="about" id="about">
+            <h1 class="section-title">About <span>Me</span></h1>
 
-                    <li class="info-item">
-                        <span class="info-title"> Last Name:</span>
-                        <span class="info-description">Niyikiza</span>
-                    </li>
-                    <li class="info-item">
-                        <span class="info-title"> Age:</span>
-                        <span class="info-description">22 Years</span>
-                    </li>
-                    <li class="info-item">
-                        <span class="info-title"> Nationality:</span>
-                        <span class="info-description">Rwandan</span>
-                    </li>
-                    <li class="info-item">
-                        <span class="info-title"> Freelance:</span>
-                        <span class="info-description">Available</span>
-                    </li>
-
-                    <li class="info-item">
-                        <span class="info-title"> Address:</span>
-                        <span class="info-description">Kigali, Rwanda</span>
-                    </li>
-                    <li class="info-item">
-                        <span class="info-title"> Phone:</span>
-                        <span class="info-description"> <br>+250 7839 54788</span>
+            <div class="about-container grid">
+                <div class="about-info">
+                    <h2 class="section-subtitle">Personal Info</h2>
+                    <ul class="info-list grid">
+                        <li class="info-item">
+                            <span class="info-title">First Name: </span>
+                            <span class="info-description">Eric</span>
                         </li>
-                    <li class="info-item">
-                        <span class="info-title"> Email:</span>
-                        <span class="info-description">ericniyikiza250@gmail.com</span>
-                    </li>
 
-                    <li class="info-item">
-                        <span class="info-title"> Languages:</span>
-                        <span class="info-description">English, French, Kinyarwanda</span>
-                    </li>
+                        <li class="info-item">
+                            <span class="info-title">Last Name: </span>
+                            <span class="info-description">Niyikiza</span>
+                        </li>
 
-                    <li class="info-item">
-                        <span class="info-title"> LinkedIn:</span>
-                        <span class="info-description">linkedin.com/in/eric-niyikiza-b2b4b4224</span>
-                    </li>
-                </ul>
-                <a href="Assets/PDF/Eric-CV.pdf" class="button button--flex">
-                Download CV
-                <i class="ri-download-2-fill button-icon"></i>
-            </a>
-            </div>
+                        <li class="info-item">
+                            <span class="info-title">Age: </span>
+                            <span class="info-description">22 Years</span>
+                        </li>
 
-            <div class="stats grid">
-                <div class="stats-box">
-                    <h3 class="stats-no">2+</h3>
-                    <p class="stats-title">Years of Experience</p>
+                        <li class="info-item">
+                            <span class="info-title">Nationality: </span>
+                            <span class="info-description">Rwandan</span>
+                        </li>
+
+                        <li class="info-item">
+                            <span class="info-title">Freelance: </span>
+                            <span class="info-description">Available</span>
+                        </li>
+
+                        <li class="info-item">
+                            <span class="info-title">Address: </span>
+                            <span class="info-description">Gasabo, Kigali, Rwanda — KN 005 St</span>
+                        </li>
+
+                        <li class="info-item">
+                            <span class="info-title">Phone: </span>
+                            <span class="info-description">+250 783 954 788</span>
+                        </li>
+
+                        <li class="info-item">
+                            <span class="info-title">Email: </span>
+                            <a href="mailto:niyikizaeric250@gmail.com" class="info-description info-link">niyikizaeric250@gmail.com</a>
+                        </li>
+
+                        <li class="info-item">
+                            <span class="info-title">Languages: </span>
+                            <span class="info-description">English, French, Kinyarwanda</span>
+                        </li>
+
+                        <li class="info-item">
+                            <span class="info-title">LinkedIn: </span>
+                            <a href="https://www.linkedin.com/in/niyikiza-eric-775980259" target="_blank" rel="noopener noreferrer" class="info-description info-link">linkedin.com/in/niyikiza-eric-775980259</a>
+                        </li>
+
+                        <li class="info-item">
+                            <span class="info-title">GitHub: </span>
+                            <a href="https://github.com/Niyikiza250" target="_blank" rel="noopener noreferrer" class="info-description info-link">github.com/Niyikiza250</a>
+                        </li>
+                    </ul>
+
+                    <a href="Assets/PDF/Eric-CV.pdf" download="Eric-Niyikiza-CV.pdf" class="button">
+                        Download CV
+                        <span class="button-icon">
+                            <i class="ri-download-2-fill"></i>
+                        </span>
+                    </a>
                 </div>
 
-                 <div class="stats-box">
-                    <h3 class="stats-no">10+</h3>
-                    <p class="stats-title">Projects <br> Completed</p>
-                </div>
-
-                 <div class="stats-box">
-                    <h3 class="stats-no">5+</h3>
-                    <p class="stats-title">Happy Clients</p>
-                </div>
-
-                 <div class="stats-box">
-                    <h3 class="stats-no">1+</h3>
-                    <p class="stats-title">Awards Won</p>
-                </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-    <div class="separator"></div>
-    <!--====== Skills =========-->
-
-    <section class="skills">
-        <h3 class="section-subtitle subtitle-center">My Skills
-        </h3>
-
-
-                <div class="skills-container grid">
-                    <div class="skills-group">
-                        <h3 class="skills-title">Frontend Developer</h3>
-
-
-                        <div class="skills-item grid">
-                            <div class="skills-data">
-                                <div class="skills-blob">
-                                    <img src="Assets/Images/html-log.jpg" alt="Html icon" class="skills-img">
-                                </div>
-
-                                <h3 class="skills-name">HTML</h3>
-                                <span class="skills-level">Advanced</span>
-                            </div>
-
-                            <div class="skills-data">
-                                <div class="skills-blob">
-                                    <img src="Assets/Images/css-logo.PNG" alt="Css icon" class="skills-img">
-                                </div>
-
-                                <h3 class="skills-name">CSS</h3>
-                                <span class="skills-level">Advanced</span>
-                            </div>
-
-                            <div class="skills-data">
-                                <div class="skills-blob">
-                                    <img src="Assets/Images/JavaScript_logo.png" alt="JavaScript icon" class="skills-img">
-                                </div>
-
-                                <h3 class="skills-name">JavaScript</h3>
-                                <span class="skills-level">Intermediate</span>
-                            </div>
-
-                            <div class="skills-data">
-                                <div class="skills-blob">
-                                    <img src="Assets/Images/React-logo.png" alt="React icon" class="skills-img">
-                                </div>
-
-                                <h3 class="skills-name">React</h3>
-                                <span class="skills-level">Basic</span>
-                            </div>
-
-                            <div class="skills-data">
-                                <div class="skills-blob">
-                                    <img src="Assets/Images/Tailwind-logo.png" alt="Tailwind icon" class="skills-img">
-                                </div>
-
-                                <h3 class="skills-name">Tailwind</h3>
-                                <span class="skills-level">Basic</span>
-                            </div>
-
-
-                        </div>
+                <div class="stats grid">
+                    <div class="stats-box">
+                        <h3 class="stats-no">2+</h3>
+                        <p class="stats-title">Years of <br> Experience</p>
                     </div>
 
-                    <div class="skills-group">
-                        <h3 class="skills-title">Web Design</h3>
+                    <div class="stats-box">
+                        <h3 class="stats-no">10+</h3>
+                        <p class="stats-title">Projects <br> Completed</p>
+                    </div>
 
+                    <div class="stats-box">
+                        <h3 class="stats-no">5+</h3>
+                        <p class="stats-title">Happy <br> Clients</p>
+                    </div>
 
-                        <div class="skills-item grid">
-                            <div class="skills-data">
-                                <div class="skills-blob">
-                                    <img src="Assets/Images/Figma-logo.png" alt="Figma icon" class="skills-img">
-                                </div>
+                    <div class="stats-box">
+                        <h3 class="stats-no">6+</h3>
+                        <p class="stats-title">Tech Stacks <br> Mastered</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-                                <h3 class="skills-name">Figma</h3>
-                                <span class="skills-level">Basic</span>
+        <div class="separator"></div>
+
+        <!--====== SKILLS =========-->
+        <section class="skills" id="skills">
+            <h2 class="section-subtitle subtitle-center">My Skills</h2>
+
+            <div class="skills-container grid">
+                <div class="skills-group">
+                    <h3 class="skills-title">Frontend Development</h3>
+                    <div class="skills-item grid">
+                        <div class="skills-data">
+                            <div class="skills-blob">
+                                <img src="Assets/Images/html-log.jpg" alt="HTML5 icon" class="skills-img">
                             </div>
+                            <h4 class="skills-name">HTML5</h4>
+                            <span class="skills-level">Advanced</span>
+                        </div>
 
-                            <div class="skills-data">
-                                <div class="skills-blob">
-                                    <img src="Assets/Images/Sketch_Logo.png" alt="Sketch icon" class="skills-img">
-                                </div>
-
-                                <h3 class="skills-name">Sketch</h3>
-                                <span class="skills-level">Basic</span>
+                        <div class="skills-data">
+                            <div class="skills-blob">
+                                <img src="Assets/Images/css-logo.png" alt="CSS3 icon" class="skills-img">
                             </div>
+                            <h4 class="skills-name">CSS3</h4>
+                            <span class="skills-level">Advanced</span>
+                        </div>
 
-                            <div class="skills-data">
-                                <div class="skills-blob">
-                                    <img src="Assets/Images/Adobe_XD-logo.png" alt="Adobe XD icon" class="skills-img">
-                                </div>
-
-                                <h3 class="skills-name">Adobe XD</h3>
-                                <span class="skills-level">Basic</span>
+                        <div class="skills-data">
+                            <div class="skills-blob">
+                                <img src="Assets/Images/JavaScript_logo.png" alt="JavaScript icon" class="skills-img">
                             </div>
+                            <h4 class="skills-name">JavaScript</h4>
+                            <span class="skills-level">Intermediate</span>
+                        </div>
 
-                            <div class="skills-data">
-                                <div class="skills-blob">
-                                    <img src="Assets/Images/Adobe_Photoshop-logo.png" alt="Adobe Photoshop icon" class="skills-img">
-                                </div>
-
-                                <h3 class="skills-name">Adobe Photoshop</h3>
-                                <span class="skills-level">Basic</span>
+                        <div class="skills-data">
+                            <div class="skills-blob">
+                                <img src="Assets/Images/React-logo.png" alt="React icon" class="skills-img">
                             </div>
+                            <h4 class="skills-name">React</h4>
+                            <span class="skills-level">Intermediate</span>
+                        </div>
 
-                            <div class="skills-data">
-                                <div class="skills-blob">
-                                    <img src="Assets/Images/Invision-logo.png" alt="Invision icon" class="skills-img">
-                                </div>
-
-                                <h3 class="skills-name">Invision</h3>
-                                <span class="skills-level">Basic</span>
+                        <div class="skills-data">
+                            <div class="skills-blob">
+                                <img src="Assets/Images/Tailwind-logo.png" alt="Tailwind CSS icon" class="skills-img">
                             </div>
+                            <h4 class="skills-name">Tailwind</h4>
+                            <span class="skills-level">Intermediate</span>
+                        </div>
 
-
+                        <div class="skills-data">
+                            <div class="skills-blob">
+                                <img src="Assets/Images/bootstrap-logo.png" alt="Bootstrap icon" class="skills-img">
+                            </div>
+                            <h4 class="skills-name">Bootstrap</h4>
+                            <span class="skills-level">Intermediate</span>
                         </div>
                     </div>
                 </div>
-    </section>
 
-    <div class="separator"></div>
+                <div class="skills-group">
+                    <h3 class="skills-title">Backend &amp; Systems</h3>
+                    <div class="skills-item grid">
+                        <div class="skills-data">
+                            <div class="skills-blob">
+                                <img src="Assets/Images/C-logo.png" alt="C Programming icon" class="skills-img">
+                            </div>
+                            <h4 class="skills-name">C / DSA</h4>
+                            <span class="skills-level">Intermediate</span>
+                        </div>
 
-    <!--========= Resume =========-->
-    <section class="resume">
-        <h3 class="section-subtitle subtitle-center">Experience & Education</h3>
+                        <div class="skills-data">
+                            <div class="skills-blob">
+                                <i class="ri-java-line skills-badge-icon" aria-hidden="true"></i>
+                            </div>
+                            <h4 class="skills-name">Java &amp; Swing</h4>
+                            <span class="skills-level">Intermediate</span>
+                        </div>
 
-        <div class="resume-container grid">
-            <div class="resume-group grid">
-                <div class="resume-item">
-                    <div class="resume-icon">
-                        <i class="ri-code-box-fill"></i>
+                        <div class="skills-data">
+                            <div class="skills-blob">
+                                <i class="ri-database-2-line skills-badge-icon" aria-hidden="true"></i>
+                            </div>
+                            <h4 class="skills-name">Hibernate / SQL</h4>
+                            <span class="skills-level">Intermediate</span>
+                        </div>
+
+                        <div class="skills-data">
+                            <div class="skills-blob">
+                                <i class="ri-code-s-slash-line skills-badge-icon" aria-hidden="true"></i>
+                            </div>
+                            <h4 class="skills-name">PHP &amp; MySQL</h4>
+                            <span class="skills-level">Intermediate</span>
+                        </div>
+
+                        <div class="skills-data">
+                            <div class="skills-blob">
+                                <i class="ri-nodejs-line skills-badge-icon" aria-hidden="true"></i>
+                            </div>
+                            <h4 class="skills-name">Node.js</h4>
+                            <span class="skills-level">Intermediate</span>
+                        </div>
+
+                        <div class="skills-data">
+                            <div class="skills-blob">
+                                <i class="ri-shield-check-line skills-badge-icon" aria-hidden="true"></i>
+                            </div>
+                            <h4 class="skills-name">App Security</h4>
+                            <span class="skills-level">Intermediate</span>
+                        </div>
                     </div>
-
-                    <span class="resume-date">2025-Present</span>
-
-                    <h3 class="resume-subtitle">Web Developer</h3>
-                    <p class="resume-description">Developing responsive websites and web applications using modern technologies.</p>
                 </div>
 
-                <div class="resume-item">
-                    <div class="resume-icon">
-                        <i class="ri-file-cloud-fill"></i>
+                <div class="skills-group">
+                    <h3 class="skills-title">UI / Web Design</h3>
+                    <div class="skills-item grid">
+                        <div class="skills-data">
+                            <div class="skills-blob">
+                                <img src="Assets/Images/Figma-logo.png" alt="Figma icon" class="skills-img">
+                            </div>
+                            <h4 class="skills-name">Figma</h4>
+                            <span class="skills-level">Intermediate</span>
+                        </div>
+
+                        <div class="skills-data">
+                            <div class="skills-blob">
+                                <img src="Assets/Images/Adobe_XD-logo.png" alt="Adobe XD icon" class="skills-img">
+                            </div>
+                            <h4 class="skills-name">Adobe XD</h4>
+                            <span class="skills-level">Basic</span>
+                        </div>
+
+                        <div class="skills-data">
+                            <div class="skills-blob">
+                                <img src="Assets/Images/Adobe_Photoshop-logo.png" alt="Adobe Photoshop icon" class="skills-img">
+                            </div>
+                            <h4 class="skills-name">Photoshop</h4>
+                            <span class="skills-level">Basic</span>
+                        </div>
+
+                        <div class="skills-data">
+                            <div class="skills-blob">
+                                <img src="Assets/Images/Sketch_Logo.png" alt="Sketch icon" class="skills-img">
+                            </div>
+                            <h4 class="skills-name">Sketch</h4>
+                            <span class="skills-level">Basic</span>
+                        </div>
+
+                        <div class="skills-data">
+                            <div class="skills-blob">
+                                <img src="Assets/Images/Invision-logo.png" alt="InVision icon" class="skills-img">
+                            </div>
+                            <h4 class="skills-name">InVision</h4>
+                            <span class="skills-level">Basic</span>
+                        </div>
                     </div>
-
-                    <span class="resume-date"> 2020-2023</span>
-
-                    <h3 class="resume-subtitle">Online Services Job</h3>
-                    <p class="resume-description"> Rwanda’s IremboGov, RDB, and RAB provide efficient, transparent online services, advancing nationwide digital accessibility. </p>
                 </div>
-
-                <div class="resume-item">
-                    <div class="resume-icon">
-                        <i class="ri-network-line"></i>
-                    </div>
-
-                    <span class="resume-date"> 2017-2020</span>
-
-                    <h3 class="resume-subtitle">Networking</h3>
-                    <p class="resume-description">Networking and managing IT infrastructure in a corporate environment. </p>
-                </div>
-
             </div>
+        </section>
 
-            <div class="resume-group grid">
-                <div class="resume-item">
-                    <div class="resume-icon">
-                        <i class="ri-graduation-cap-fill"></i>
+        <div class="separator"></div>
+
+        <!--========= RESUME =========-->
+        <section class="resume" id="resume">
+            <h2 class="section-subtitle subtitle-center">Experience &amp; Education</h2>
+
+            <div class="resume-container grid">
+                <div class="resume-group grid">
+                    <div class="resume-item">
+                        <div class="resume-icon">
+                            <i class="ri-code-box-fill"></i>
+                        </div>
+                        <span class="resume-date">Aug 2025 - Present</span>
+                        <h3 class="resume-subtitle">Freelance Developer — Online Observation System for Shoe Sales</h3>
+                        <p class="resume-description">
+                            Designed and implemented an e-commerce behavior tracking platform with role-based Admin,
+                            Manager, and Customer dashboards, MySQL authentication, payment processing, and TCPDF reports.
+                        </p>
                     </div>
 
-                    <span class="resume-date">2024-Present</span>
+                    <div class="resume-item">
+                        <div class="resume-icon">
+                            <i class="ri-terminal-box-line"></i>
+                        </div>
+                        <span class="resume-date">2024 - Present</span>
+                        <h3 class="resume-subtitle">Student Developer — Academic &amp; Full-Stack Projects</h3>
+                        <p class="resume-description">
+                            Built MIFEM with ARTEX security auditing, a Java Swing/Hibernate e-commerce system,
+                            C compilers &amp; stack tools, PHP/MySQL CRUD apps, and responsive web applications.
+                        </p>
+                    </div>
 
-                    <h3 class="resume-subtitle">Software Engineering</h3>
-                    <p class="resume-description">I'm currently pursuing a degree in Software Engineering at the Adventist University of Central Africa.</p>
-                    <p class="resume-description"> This degree teaches programming, systems, design, databases, project management, and practical development skills.</p>
+                    <div class="resume-item">
+                        <div class="resume-icon">
+                            <i class="ri-router-line"></i>
+                        </div>
+                        <span class="resume-date">2023 - 2024</span>
+                        <h3 class="resume-subtitle">Volunteer IT Assistant — Local Community Projects</h3>
+                        <p class="resume-description">
+                            Assisted in setting up local computer networks (LAN) for small businesses in Musanze &amp;
+                            Gasabo, supporting hardware/software troubleshooting and system updates.
+                        </p>
+                    </div>
                 </div>
-                
 
-                <div class="resume-item">
-                    <div class="resume-icon">
-                        <i class="ri-briefcase-3-line"></i>
+                <div class="resume-group grid">
+                    <div class="resume-item">
+                        <div class="resume-icon">
+                            <i class="ri-graduation-cap-fill"></i>
+                        </div>
+                        <span class="resume-date">2022 - Present</span>
+                        <h3 class="resume-subtitle">B.Sc. in Software Engineering — AUCA</h3>
+                        <p class="resume-description">
+                            Studying Software Engineering at the Adventist University of Central Africa (Kigali),
+                            focusing on web development, data structures, compilers, databases, security, and networking.
+                        </p>
                     </div>
 
-                    <span class="resume-date">2017-2019</span>
-
-                    <h3 class="resume-subtitle">High School Diploma</h3>
-                    <p class="resume-description">I completed my high school education at ITB-Ruhengeri Musanze in the faculty on Networking.</p>
-                </div>
-
-                <div class="resume-item">
-                    <div class="resume-icon">
-                        <i class="ri-id-card-fill"></i>
+                    <div class="resume-item">
+                        <div class="resume-icon">
+                            <i class="ri-book-open-line"></i>
+                        </div>
+                        <span class="resume-date">2024 - Present</span>
+                        <h3 class="resume-subtitle">Self-Learning Path in Software &amp; Network Engineering</h3>
+                        <p class="resume-description">
+                            Advancing practical skills across HTML5, CSS3, JavaScript, React, PHP, MySQL, Java, C,
+                            and network engineering fundamentals.
+                        </p>
                     </div>
 
-                    <span class="resume-date">2017-2018</span>
-
-                    <h3 class="resume-subtitle">IT Technician certificate</h3>
-                    <p class="resume-description">I worked as an IT technician, providing technical support and maintaining computer systems in a school environment.</p>
+                    <div class="resume-item">
+                        <div class="resume-icon">
+                            <i class="ri-briefcase-3-line"></i>
+                        </div>
+                        <span class="resume-date">2019</span>
+                        <h3 class="resume-subtitle">Secondary School Diploma in Networking — ITB Ruhengeri</h3>
+                        <p class="resume-description">
+                            Specialized in networking fundamentals, hardware setup, and network troubleshooting in Musanze, Rwanda.
+                        </p>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
     </main>
 
     <!--=========== STYLE SWITCHER ==========-->
+    <aside class="style-switcher" id="style-switcher" aria-label="Theme Switcher">
+        <button type="button" class="style-switcher-toggler" id="switcher-toggler" aria-label="Toggle color switcher">
+            <i class="ri-settings-3-line"></i>
+        </button>
+        <button type="button" class="style-switcher-theme" id="theme-toggler" aria-label="Toggle dark and light mode">
+            <i class="ri-moon-line" id="theme-icon"></i>
+        </button>
 
+        <h3 class="style-switcher-title">Theme Colors</h3>
+        <button type="button" class="style-switcher-close" id="switcher-close" aria-label="Close color switcher">
+            <i class="ri-close-line"></i>
+        </button>
+
+        <div class="style-switcher-colors">
+            <button type="button" class="style-switcher-color active-color" data-hue="271" style="background: hsl(271, 76%, 53%);" aria-label="Purple theme"></button>
+            <button type="button" class="style-switcher-color" data-hue="215" style="background: hsl(215, 76%, 53%);" aria-label="Blue theme"></button>
+            <button type="button" class="style-switcher-color" data-hue="156" style="background: hsl(156, 72%, 42%);" aria-label="Emerald theme"></button>
+            <button type="button" class="style-switcher-color" data-hue="348" style="background: hsl(348, 76%, 53%);" aria-label="Crimson theme"></button>
+            <button type="button" class="style-switcher-color" data-hue="32" style="background: hsl(32, 85%, 50%);" aria-label="Amber theme"></button>
+        </div>
+    </aside>
 
     <!--=========== MAIN JS ==========-->
-    <script src="Assets/JS/main.js"></script>
-    
+    <script src="Assets/JS/Main.js"></script>
 </body>
 </html>
