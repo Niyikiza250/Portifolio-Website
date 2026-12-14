@@ -1,11 +1,14 @@
-/*=============== CONTACT FORM VALIDATION & SUBMISSION ===============*/
+/*=============== CONTACT FORM VALIDATION & EMAIL DELIVERY ===============*/
 const contactForm = document.getElementById('contact-form');
 const contactName = document.getElementById('contact-name');
 const contactEmail = document.getElementById('contact-email');
 const contactSubject = document.getElementById('contact-subject');
 const contactMessageInput = document.getElementById('contact-message-input');
 const contactStatus = document.getElementById('contact-message');
+const contactSubmit = document.getElementById('contact-submit');
 
+const RECIPIENT_EMAIL = 'niyikizaeric250@gmail.com';
+const FORMSUBMIT_ENDPOINT = `https://formsubmit.co/ajax/${RECIPIENT_EMAIL}`;
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 const showStatus = (text, type) => {
@@ -17,8 +20,15 @@ const showStatus = (text, type) => {
   }
 };
 
+const setSubmitting = (isSubmitting) => {
+  if (!contactSubmit) return;
+  contactSubmit.disabled = isSubmitting;
+  contactSubmit.style.opacity = isSubmitting ? '0.7' : '';
+  contactSubmit.style.pointerEvents = isSubmitting ? 'none' : '';
+};
+
 if (contactForm) {
-  contactForm.addEventListener('submit', (e) => {
+  contactForm.addEventListener('submit', async (e) => {
     e.preventDefault();
 
     const name = contactName.value.trim();
@@ -37,21 +47,45 @@ if (contactForm) {
       return;
     }
 
-    const mailtoSubject = encodeURIComponent(`[Portfolio] ${subject}`);
-    const mailtoBody = encodeURIComponent(
-      `Name: ${name}\nEmail: ${email}\n\nMessage:\n${body}`
-    );
+    setSubmitting(true);
+    showStatus('Sending your message...', '');
 
-    showStatus(
-      `Thank you, ${name}! Your message is ready — opening your email client to send it.`,
-      'success'
-    );
+    try {
+      const response = await fetch(FORMSUBMIT_ENDPOINT, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json'
+        },
+        body: JSON.stringify({
+          name,
+          email,
+          _replyto: email,
+          _subject: `[Portfolio] ${subject}`,
+          message: body,
+          _template: 'table',
+          _captcha: 'false'
+        })
+      });
 
-    window.location.href = `mailto:niyikizaeric250@gmail.com?subject=${mailtoSubject}&body=${mailtoBody}`;
-    contactForm.reset();
+      const result = await response.json().catch(() => ({}));
 
-    setTimeout(() => {
-      showStatus('', '');
-    }, 6000);
+      if (response.ok && (result.success === 'true' || result.success === true || !result.error)) {
+        showStatus(
+          `Thank you, ${name}! Your message has been sent to Eric's email.`,
+          'success'
+        );
+        contactForm.reset();
+      } else {
+        throw new Error(result.message || 'Email delivery failed');
+      }
+    } catch (err) {
+      showStatus(
+        `Could not send automatically right now. Please email ${RECIPIENT_EMAIL} directly.`,
+        'error'
+      );
+    } finally {
+      setSubmitting(false);
+    }
   });
 }
